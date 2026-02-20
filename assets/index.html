@@ -4,26 +4,196 @@
     <meta charset="UTF-8" />
     <title>Eduardo Sossa | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/styles.css" />
+    <meta
+      name="description"
+      content="Eduardo Sossa - Industrial Engineer & Management Master's Student. Building systems. Creating value."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <h1>Eduardo Sossa</h1>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Projects</a></li>
-          <li><a href="#">Contact</a></li>
+    <header class="header">
+      <nav class="nav">
+        <a href="#home" class="nav-logo">Eduardo Sossa</a>
+        <button class="nav-toggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <section class="hero">
-      <h2>Industrial Engineer & Management Master's Student</h2>
-      <p>Building systems. Creating value.</p>
-    </section>
+    <main>
+      <section id="home" class="hero">
+        <p class="hero-label">
+          Industrial Engineer · Management Master's Student
+        </p>
+        <h1 class="hero-title">Building systems.<br />Creating value.</h1>
+        <p class="hero-subtitle">
+          I design and improve processes, analyze data, and lead projects that
+          drive results.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in touch</a>
+        </div>
+      </section>
 
-    <script src="assets/js/script.js"></script>
+      <section id="about" class="section about">
+        <div class="container">
+          <h2 class="section-title">About me</h2>
+          <div class="about-grid">
+            <div class="about-content">
+              <p>
+                I'm Eduardo Sossa, an Industrial Engineer with a passion for
+                optimization, data-driven decisions, and turning complex
+                problems into clear solutions.
+              </p>
+              <p>
+                Currently pursuing a Master's in Management, I combine technical
+                rigor with strategic thinking to deliver impact in operations,
+                analytics, and project leadership.
+              </p>
+              <p>
+                When I'm not in spreadsheets or process maps, I enjoy learning
+                new tools and staying curious about technology and business.
+              </p>
+            </div>
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="highlight-value">Industrial Engineering</span>
+                <span class="highlight-label">Background</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-value">Management</span>
+                <span class="highlight-label">Master's focus</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-value">Systems & processes</span>
+                <span class="highlight-label">Core interest</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2 class="section-title">Skills & tools</h2>
+          <ul class="skills-list">
+            <li><span class="skill-tag">Process optimization</span></li>
+            <li><span class="skill-tag">Data analysis</span></li>
+            <li><span class="skill-tag">Project management</span></li>
+            <li><span class="skill-tag">Excel / Google Sheets</span></li>
+            <li><span class="skill-tag">SQL</span></li>
+            <li><span class="skill-tag">Python</span></li>
+            <li><span class="skill-tag">Process mapping</span></li>
+            <li><span class="skill-tag">Lean / Six Sigma</span></li>
+            <li><span class="skill-tag">Dashboard design</span></li>
+            <li><span class="skill-tag">Stakeholder management</span></li>
+          </ul>
+          <p class="skills-note">
+            Add or remove skills in <code>index.html</code> to match your
+            experience.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-placeholder">
+                <span>Project 1</span>
+              </div>
+              <h3>Project name</h3>
+              <p>
+                Short description of the project, technologies used, and your
+                role. Replace with your real projects.
+              </p>
+              <a href="#" class="project-link">View project →</a>
+            </article>
+            <article class="project-card">
+              <div class="project-placeholder">
+                <span>Project 2</span>
+              </div>
+              <h3>Project name</h3>
+              <p>
+                Short description of the project, technologies used, and your
+                role. Replace with your real projects.
+              </p>
+              <a href="#" class="project-link">View project →</a>
+            </article>
+            <article class="project-card">
+              <div class="project-placeholder">
+                <span>Project 3</span>
+              </div>
+              <h3>Project name</h3>
+              <p>
+                Short description of the project, technologies used, and your
+                role. Replace with your real projects.
+              </p>
+              <a href="#" class="project-link">View project →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <p class="contact-intro">
+            I'm open to collaboration, internships, and new opportunities. Reach
+            out via email or connect on LinkedIn.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:your.email@example.com" class="contact-link">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              your.email@example.com
+            </a>
+            <a
+              href="https://linkedin.com/in/yourprofile"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              <span class="contact-icon" aria-hidden="true">in</span>
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/yourusername"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              <span class="contact-icon" aria-hidden="true">⌘</span>
+              GitHub
+            </a>
+          </div>
+          <p class="contact-note">
+            Replace the links above with your real email, LinkedIn, and GitHub.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Eduardo Sossa. Built with care.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
